@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Qil Top Up - Top Up Game Murah, Cepat & Aman</title>
+
+    <meta
+        name="description"
+        content="Qil Top Up menyediakan layanan top up game murah, cepat, aman, dan terpercaya untuk Mobile Legends, Free Fire, PUBG Mobile, Genshin Impact, dan Roblox."
+    >
+
+    <meta
+        name="keywords"
+        content="top up game, top up murah, top up ml, top up ff, top up pubg, top up genshin, top up roblox, diamond ml, uc pubg, genesis crystal genshin"
+    >
+
+    <meta name="author" content="Qil Top Up">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Qil Top Up - Top Up Game Murah & Cepat">
+    <meta property="og:description" content="Top up game murah, cepat, aman, dan terpercaya.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="id_ID">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader-wrapper">
+            <div class="loader-circle"></div>
+            <h2 class="loader-title">Qil Top Up</h2>
+            <p class="loader-text">Memuat pengalaman gaming terbaik...</p>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Main Wrapper -->
+    <div class="site-wrapper">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="container">
+
+                <div class="navbar">
+
+                    <a href="#" class="logo">
+                        <span class="logo-glow">Qil</span>
+                        <span class="logo-text">Top Up</span>
+                    </a>
+
+                    <nav class="nav-menu">
+                        <a href="#games">Game</a>
+                        <a href="#features">Keunggulan</a>
+                        <a href="#faq">FAQ</a>
+                    </nav>
+
+                </div>
+
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="container">
+
+                <div class="hero-content">
+
+                    <span class="hero-badge">
+                        ⚡ Top Up Instan & Terpercaya
+                    </span>
+
+                    <h1 class="hero-title">
+                        Top Up Game
+                        <span>Murah, Cepat & Aman</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Qil Top Up menyediakan layanan top up game favoritmu
+                        dengan proses cepat, harga hemat, dan transaksi aman.
+                    </p>
+
+                    <div class="hero-action">
+                        <a href="#games" class="hero-button">
+                            Pilih Game
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Search -->
+        <section class="search-section">
+            <div class="container">
+
+                <div class="search-wrapper">
+
+                    <label for="gameSearch" class="sr-only">
+                        Cari Game
+                    </label>
+
+                    <input
+                        type="text"
+                        id="gameSearch"
+                        class="search-input"
+                        placeholder="Cari game favoritmu..."
+                    >
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Game Section -->
+        <main>
+            <section class="game-section" id="games">
+
+                <div class="container">
+
+                    <div class="section-header">
+                        <h2>Pilih Game Favorit</h2>
+                        <p>
+                            Klik game untuk mulai top up dengan mudah.
+                        </p>
+                    </div>
+
+                    <div class="game-grid">
+
+                        <!-- Mobile Legends -->
+                        <article
+                            class="game-card"
+                            data-game="Mobile Legends"
+                        >
+                            <div class="game-image-wrapper">
+                                <img
+                                    src="assets/ml.jpg"
+                                    alt="Mobile Legends"
+                                    class="game-image"
+                                >
+                            </div>
+
+                            <div class="game-content">
+                                <h3>Mobile Legends</h3>
+                                <p>Diamond murah & proses instan</p>
+                            </div>
+                        </article>
+
+                        <!-- Free Fire -->
+                        <article
+                            class="game-card"
+                            data-game="Free Fire"
+                        >
+                            <div class="game-image-wrapper">
+                                <img
+                                    src="assets/ff.jpeg"
+                                    alt="Free Fire"
+                                    class="game-image"
+                                >
+                            </div>
+
+                            <div class="game-content">
+                                <h3>Free Fire</h3>
+                                <p>Top up diamond cepat & aman</p>
+                            </div>
+                        </article>
+
+                        <!-- PUBG -->
+                        <article
+                            class="game-card"
+                            data-game="PUBG Mobile"
+                        >
+                            <div class="game-image-wrapper">
+                                <img
+                                    src="assets/pubg.jpeg"
+                                    alt="PUBG Mobile"
+                                    class="game-image"
+                                >
+                            </div>
+
+                            <div class="game-content">
+                                <h3>PUBG Mobile</h3>
+                                <p>Beli UC dengan harga terbaik</p>
+                            </div>
+                        </article>
+
+                        <!-- Genshin -->
+                        <article
+                            class="game-card"
+                            data-game="Genshin Impact"
+                        >
+                            <div class="game-image-wrapper">
+                                <img
+                                    src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800"
+                                    alt="Genshin Impact"
+                                    class="game-image"
+                                >
+                            </div>
+
+                            <div class="game-content">
+                                <h3>Genshin Impact</h3>
+                                <p>Genesis Crystal murah</p>
+                            </div>
+                        </article>
+
+                        <!-- Roblox -->
+                        <article
+                            class="game-card"
+                            data-game="Roblox"
+                        >
+                            <div class="game-image-wrapper">
+                                <img
+                                    src="https://images.unsplash.com/photo-1511882150382-421056c89033?w=800"
+                                    alt="Roblox"
+                                    class="game-image"
+                                >
+                            </div>
+
+                            <div class="game-content">
+                                <h3>Roblox</h3>
+                                <p>Robux murah & terpercaya</p>
+                            </div>
+                        </article>
+
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Features -->
+            <section
+                class="feature-section"
+                id="features"
+            >
+                <div class="container">
+
+                    <div class="section-header">
+                        <h2>Kenapa Pilih Qil Top Up?</h2>
+                    </div>
+
+                    <div class="feature-grid">
+
+                        <article class="feature-card">
+                            <h3>⚡ Proses Cepat</h3>
+                            <p>
+                                Top up diproses secara instan tanpa ribet.
+                            </p>
+                        </article>
+
+                        <article class="feature-card">
+                            <h3>🔒 Aman</h3>
+                            <p>
+                                Data akun aman tanpa perlu password.
+                            </p>
+                        </article>
+
+                        <article class="feature-card">
+                            <h3>💸 Harga Murah</h3>
+                            <p>
+                                Harga kompetitif dengan promo menarik.
+                            </p>
+                        </article>
+
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- FAQ -->
+            <section class="faq-section" id="faq">
+                <div class="container">
+
+                    <div class="section-header">
+                        <h2>FAQ</h2>
+                    </div>
+
+                    <div class="faq-wrapper">
+
+                        <article class="faq-item">
+                            <h3>Apakah top up aman?</h3>
+                            <p>
+                                Ya, transaksi aman dan terpercaya.
+                            </p>
+                        </article>
+
+                        <article class="faq-item">
+                            <h3>Berapa lama proses top up?</h3>
+                            <p>
+                                Umumnya berlangsung beberapa detik hingga menit.
+                            </p>
+                        </article>
+
+                        <article class="faq-item">
+                            <h3>Metode pembayaran apa saja?</h3>
+                            <p>
+                                Mendukung e-wallet, transfer bank,
+                                QRIS, dan lainnya.
+                            </p>
+                        </article>
+
+                    </div>
+
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+
+                <div class="footer-content">
+
+                    <h2>Qil Top Up</h2>
+
+                    <p>
+                        Top up game murah, cepat, aman, dan terpercaya.
+                    </p>
+
+                    <small>
+                        © 2026 Qil Top Up. All Rights Reserved.
+                    </small>
+
+                </div>
+
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
